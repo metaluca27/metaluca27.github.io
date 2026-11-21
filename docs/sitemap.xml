@@ -2,27 +2,33 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://infoloomia.com/</loc>
-        <lastmod>2026-10-30T03:15:40+09:00</lastmod>
+        <lastmod>2026-11-21T15:50:34+09:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <url>
         <loc>https://infoloomia.com/about.html</loc>
-        <lastmod>2026-10-30T03:15:40+09:00</lastmod>
+        <lastmod>2026-11-21T15:50:34+09:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://infoloomia.com/contact.html</loc>
-        <lastmod>2026-10-30T03:15:40+09:00</lastmod>
+        <lastmod>2026-11-21T15:50:34+09:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://infoloomia.com/privacy-policy.html</loc>
-        <lastmod>2026-10-30T03:15:40+09:00</lastmod>
+        <lastmod>2026-11-21T15:50:34+09:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://infoloomia.com/posts/2026-11-20-%EA%B3%B5%EB%AA%A8%EC%A0%84-%EB%84%A4-%EB%B2%88-%EC%97%B0%EC%86%8D-%EB%96%A8%EC%96%B4%EC%A7%84-11%EC%9B%94.html</loc>
+        <lastmod>2026-11-20T00:00:00+09:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
     </url>
     <url>
         <loc>https://infoloomia.com/posts/2026-10-30-%EC%93%B8%EB%AA%A8%EB%8A%94-%EC%97%86%EB%8A%94%EB%8D%B0-%EC%9B%83%EA%B8%B4-%EA%B1%B8-%EB%A7%8C%EB%93%A4%EC%97%88%EC%96%B4%EC%9A%94.html</loc>

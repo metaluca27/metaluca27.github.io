@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>공모전에 네 번 연속 떨어진 11월 — 열다섯 번 내고 아직 한 번도 못 붙은 사람의 중간 정산 - InfoLoomia</title>
+    <meta name="description" content="석 달 동안 공모전에 열다섯 번 냈어요. 11월에만 네 번 떨어졌고, 붙은 건 아직 없어요. 캔바, 구세군, AI 영상, 마사회. 떨어질 때마다 뭐가 남았는지 적어봤어요. 그리고 제일 많이 읽힌 글이 하필 '떨어졌어요' 글이었다는 이야기.">
+    <link rel="canonical" href="https://infoloomia.com/posts/2026-11-20-%EA%B3%B5%EB%AA%A8%EC%A0%84-%EB%84%A4-%EB%B2%88-%EC%97%B0%EC%86%8D-%EB%96%A8%EC%96%B4%EC%A7%84-11%EC%9B%94.html">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AdSense Auto-injection -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3073744952767165" crossorigin="anonymous"></script>
+    
+    <style>
+        :root {
+            --bg-color: #0d0f14;
+            --card-bg: rgba(22, 28, 45, 0.6);
+            --border-color: rgba(255, 255, 255, 0.08);
+            --primary-color: #3b82f6;
+            --primary-glow: rgba(59, 130, 246, 0.15);
+            --accent-color: #a855f7;
+            --text-main: #f3f4f6;
+            --text-muted: #9ca3af;
+            --font-display: 'Outfit', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: var(--font-body);
+            line-height: 1.7;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(59, 130, 246, 0.08) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(168, 85, 247, 0.08) 0%, transparent 40%);
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            width: 100%;
+        }
+
+        /* Header / Navbar */
+        header {
+            border-bottom: 1px solid var(--border-color);
+            background: rgba(13, 15, 20, 0.8);
+            backdrop-filter: blur(12px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #3b82f6 0%, #a855f7 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-main);
+            font-weight: 500;
+            font-size: 1.05rem;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(135deg, #3b82f6 0%, #a855f7 100%);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section (only on homepage) */
+        .hero {
+            padding: 80px 0 60px;
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .hero h1 {
+            font-family: var(--font-display);
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+            background: linear-gradient(135deg, #f3f4f6 30%, #9ca3af 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Main Content Layout */
+        .main-layout {
+            display: grid;
+            grid-template-columns: 8fr 4fr;
+            gap: 40px;
+            margin: 60px 0;
+            flex: 1;
+        }
+
+        @media (max-width: 968px) {
+            .main-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Cards and Post list */
+        .post-list {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .post-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 30px;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(5px);
+        }
+
+        .post-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(135deg, #3b82f6 0%, #a855f7 100%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .post-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(59, 130, 246, 0.3);
+            box-shadow: 0 10px 30px var(--primary-glow);
+        }
+
+        .post-card:hover::before {
+            opacity: 1;
+        }
+
+        .post-meta {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 12px;
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .post-title {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            line-height: 1.3;
+        }
+
+        .post-title a {
+            color: var(--text-main);
+        }
+
+        .post-title a:hover {
+            background: linear-gradient(135deg, #3b82f6 0%, #a855f7 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .post-excerpt {
+            color: var(--text-muted);
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+        }
+
+        .read-more {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        /* Post Content Detail page */
+        .post-detail {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(5px);
+        }
+
+        .post-detail h1 {
+            font-family: var(--font-display);
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.25;
+            background: linear-gradient(135deg, #f3f4f6 60%, #9ca3af 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .post-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-top: 30px;
+        }
+
+        .post-content h2 {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            margin: 45px 0 20px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border-color);
+            color: var(--text-main);
+        }
+
+        .post-content h3 {
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            margin: 30px 0 15px;
+            color: var(--text-main);
+        }
+
+        .post-content p {
+            margin-bottom: 20px;
+            color: #d1d5db;
+        }
+
+        .post-content ul, .post-content ol {
+            margin: 0 0 20px 30px;
+        }
+
+        .post-content li {
+            margin-bottom: 8px;
+        }
+
+        .post-content blockquote {
+            border-left: 4px solid var(--primary-color);
+            padding: 10px 20px;
+            background: rgba(59, 130, 246, 0.05);
+            margin: 30px 0;
+            font-style: italic;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .post-content code {
+            background: rgba(255, 255, 255, 0.07);
+            padding: 3px 6px;
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 0.95em;
+        }
+
+        .post-content pre {
+            background: #111827;
+            padding: 20px;
+            border-radius: 12px;
+            overflow-x: auto;
+            margin: 30px 0;
+            border: 1px solid var(--border-color);
+        }
+
+        .post-content pre code {
+            background: none;
+            padding: 0;
+            border-radius: 0;
+            font-size: 0.9em;
+            color: #f3f4f6;
+        }
+
+        /* Sidebar styling */
+        .sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .widget {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 25px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .widget-title {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* AdSense Slots */
+        .adsense-slot {
+            margin: 30px 0;
+            padding: 10px;
+            border: 1px dashed var(--border-color);
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 8px;
+            text-align: center;
+            min-height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .adsense-slot::before {
+            content: 'ADVERTISEMENT';
+            position: absolute;
+            top: 5px;
+            left: 10px;
+            font-size: 0.65rem;
+            color: var(--text-muted);
+            letter-spacing: 1px;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--border-color);
+            padding: 40px 0;
+            background: rgba(13, 15, 20, 0.9);
+            margin-top: auto;
+            text-align: center;
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 20px;
+            list-style: none;
+        }
+
+        .footer-links a {
+            color: var(--text-muted);
+        }
+
+        .footer-links a:hover {
+            color: var(--text-main);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="/" class="logo">
+                <i class="fa-solid fa-compass"></i> InfoLoomia
+            </a>
+            <ul class="nav-links">
+                <li><a href="/">홈</a></li>
+                <li><a href="https://github.com/metaluca27" target="_blank">GitHub</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero / Headline (Only on Homepage) -->
+    
+
+    <!-- Main Content Layout -->
+    <div class="container main-layout">
+        
+        <!-- Center Content -->
+        <main>
+            
+        <article class="post-detail">
+            <h1>공모전에 네 번 연속 떨어진 11월 — 열다섯 번 내고 아직 한 번도 못 붙은 사람의 중간 정산</h1>
+            
+        <div class="post-meta">
+            <span><i class="fa-regular fa-calendar"></i> 2026-11-20</span>
+            <span><i class="fa-regular fa-folder"></i> 삽질기</span>
+            <span><i class="fa-regular fa-user"></i> Luka</span>
+        </div>
+        
+            
+    <div class="adsense-slot">
+        <!-- 본문 내 광고 영역 -->
+        <ins class="adsbygoogle"
+             style="display:block; text-align:center;"
+             data-ad-layout="in-article"
+             data-ad-format="fluid"
+             data-ad-client="ca-pub-3073744952767165"
+             data-ad-slot="body"></ins>
+        <script>
+             (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+    </div>
+    
+            <div class="post-content">
+                <p>안녕하세요, 코딩은 못 하지만 IT가 너무 궁금한 비개발자 루카(Luka)입니다.</p>
+<p>오늘 아침에 한국마사회 공모전 결과가 떴어요. 두 점 냈는데 둘 다 없었어요. 이번 달 들어 네 번째예요. 11월 3일, 11일, 17일, 그리고 오늘 20일. 17일 동안 네 번.</p>
+<p>이 블로그에 "만들었는데 사람이 안 와요"는 많이 썼는데, "냈는데 떨어졌어요"를 모아서 쓴 적은 없어서요. 오늘은 그걸 할게요.</p>
+<h2>먼저 왜 자꾸 내냐면요</h2>
+<p>상금 보고 내는 건 아니에요. 대상이 25만 원인 데도 있었어요. 제가 공모전에 내는 이유는 <strong>이력 한 줄</strong>이에요. 전자책 저자 소개, 강의 소개, 어디 지원서에 쓸 "○○ 공모전 출품" 한 줄. 저는 원래 그림 그리던 사람이라 전시랑 수상 이력이 곧 경력이라는 감각이 남아 있어요.</p>
+<p>그래서 기준도 하나예요. <strong>이름값 있는 데만 낸다. 떨어져도 안 부끄럽게.</strong> 공공기관, 큰 단체, 미술관. 작은 업체 홍보 이벤트는 상금이 있어도 웬만하면 걸러요.</p>
+<h2>석 달 성적표</h2>
+<p>8월 말부터 오늘까지예요.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>낸 것</td>
+<td>15건</td>
+</tr>
+<tr>
+<td>떨어진 것</td>
+<td>6건</td>
+</tr>
+<tr>
+<td>결과 기다리는 것</td>
+<td>8건</td>
+</tr>
+<tr>
+<td>만드는 중</td>
+<td>1건</td>
+</tr>
+<tr>
+<td>붙은 것</td>
+<td><strong>0건</strong></td>
+</tr>
+</tbody>
+</table>
+<p>AI 숏폼, AI 영상, AI 이미지, 디자인 템플릿, 미디어아트, 게임, 에세이, 명함까지. 분야는 다 달라요. 공통점은 전부 AI랑 같이 만들었다는 것, 그리고 아직 하나도 안 붙었다는 거예요.</p>
+<h2>11월에 떨어진 네 개, 그리고 남은 것</h2>
+<h3>1. 캔바 크리에이터 (11월 3일)</h3>
+<p>이건 공모전이라기보다 지원이에요. 캔바가 뽑는 공식 크리에이터. 9월 12일에 냈고 <strong>52일 뒤에</strong> 떨어졌어요.</p>
+<p>준비가 제일 길었어요. 그동안 저는 남이 만든 캔바 템플릿을 골라서 내용만 바꾸는 식으로 일해왔는데, 지원 조건이 "빈 페이지에서 직접 짠 템플릿"이어야 했어요. 그래서 8월 30일부터 하루 1시간 반씩, 포스터·제안서·초대장·명함·메뉴판·수료증까지 열 종류를 빈 페이지에서 만들었어요. 제출하는 날엔 폼이 "저장 실패"를 반복해서 결국 담당자 메일로 보냈고요.</p>
+<p>떨어진 메일엔 "포트폴리오를 정성껏 검토했고, 기준이 높다"고 써 있었어요. 어떤 기준인지 물어보는 답장을 보냈는데 아직 회신은 없어요.</p>
+<p><strong>남은 것</strong>: 남의 템플릿 안 쓰고 만든 디자인 열 개. 이건 떨어져도 제 거예요. 그리고 내년 모집 때 지원자한테 먼저 알려준대요.</p>
+<h3>2. 구세군 자선냄비 AI 영상 (11월 11일)</h3>
+<p>60초 이내 영상이었어요. "종소리 한 번에 빛이 번진다"는 컨셉으로 52초를 만들었어요. 그림 일곱 장을 AI로 그리고, 두 컷만 움직이게 하고, 효과음을 얹었어요. 중간에 공식 자선냄비 사진을 참고로 넣었더니 장면 속 냄비가 진짜 모양으로 나와서, 이건 좀 뿌듯했어요.</p>
+<p>결과는 메일이 아니라 홈페이지 공지로 나왔어요. 그래서 발표 다음 날에야 알았어요. 수상작 열 개 중에 제 건 없었고, 인기상에 제 제목이랑 비슷한 「작은 종소리, 생명의 빛」이 있었어요. 다른 분 작품이에요.</p>
+<p><strong>남은 것</strong>: 공식 요강 원문을 먼저 읽는 습관. 이 공모전은 포스터 문구랑 요강 문서 내용이 달라서, 원문을 안 봤으면 필수 문구를 틀릴 뻔했어요.</p>
+<h3>3. AI 영상 시리즈 공모전 (11월 17일)</h3>
+<p>이게 제일 공들인 거예요. 제가 아크릴로 그린 초상화 한 장에서 시작한 웹소설이 있는데, 그걸 48초짜리 영상으로 만들어서 냈어요. 324편 중에 8팀을 뽑는 거였고, 심사 80퍼센트에 관객 반응 20퍼센트였어요.</p>
+<p>재생수 500대, 좋아요 3개, 댓글 4개. 댓글 중에 "그림체가 특이하네요"가 있어서 "아크릴로 그린 원화로 만들어서요"라고 답했어요. 제 화풍이 차별점으로 먹히긴 했어요. 근데 옆에 실사 고양이가 나오는 로맨스 영상은 재생 1,100에 좋아요 30이었어요. 올린 지 닷새 만에요.</p>
+<p>떨어진 이유는 안 알려줘요. 그냥 명단에 없었어요.</p>
+<p><strong>남은 것</strong>: 귀여운 동물이랑 실사가 조회수를 가져간다는 숫자. 그리고 사극 판타지 그림체로 48초 영상을 만드는 방법은 이제 알아요. 영상은 그 사이트에 그대로 있어요.</p>
+<h3>4. 한국마사회 말 AI 이미지 (11월 20일, 오늘)</h3>
+<p>AI 이미지 두 점에 사연 300자 이상씩 붙여서 냈어요. 사연은 진짜 제 얘기예요. 20대 중반에 제주에서 승마 체험을 했는데, 말이 너무 커서 뒷걸음질 쳤다가, 말 눈이 "괜찮아" 하는 것 같아서 올라탔던 기억. 그걸 제 아크릴 원화 두 장을 화풍 참고로 넣어서 그렸어요. 겹구름, 검은 실루엣, 노을. 제 그림체가 꽤 잘 나왔어요.</p>
+<p>대상작은 「얼어붙은 차원을 깨우는 시선」이에요. 얼음 구멍 아래서 올려다본 흰 말. 실사풍이고, 앵글이 극적이에요.</p>
+<p><strong>남은 것</strong>: 이 공모전에선 "사진으로는 못 찍는 장면을 사진처럼" 만든 쪽이 이겼다는 관찰. 제 건 그림처럼 만들었고요. 회화풍이 틀린 게 아니라, 이 심사에선 안 통했다는 것까지만 알아요.</p>
+<h2>웃긴 게 하나 있어요</h2>
+<p>제가 스레드에 매일 글을 올리는데, 지난 한 달 동안 제일 많이 읽힌 글이 뭐였냐면요.</p>
+<p><strong>「공모전에서 떨어졌어요」</strong>예요. 조회 5,200, 답글 36개.</p>
+<p>붙었다는 글이 아니라 떨어졌다는 글이 제일 잘 됐어요. 거기에 제작할 때 쓴 프롬프트 시트를 "댓글 주시면 보내드릴게요"로 걸었더니 답글이 36개 달렸어요. 그 글 덕분에 팔로워가 꽤 늘었고요.</p>
+<p>이게 뭘 말하냐면, 사람들이 궁금한 건 상 받은 결과가 아니라 <strong>떨어진 사람이 뭘 어떻게 만들었는지</strong>라는 거예요. 이 블로그가 넉 달 동안 배운 것도 똑같아요. 그래서 이 글도 쓰는 거고요.</p>
+<h2>그래서 바꾼 것</h2>
+<p>여섯 번 떨어지면서 규칙이 몇 개 생겼어요.</p>
+<ul>
+<li><strong>이름값 있는 데만 낸다.</strong> 이건 원래 있던 거고, 더 세게 지켜요.</li>
+<li><strong>직접 촬영이 필수인 공모전은 거른다.</strong> 9월에 하나 놓쳤어요. 현장 촬영이 조건이었는데, 저는 AI로 만드는 사람이라 애초에 안 맞았어요.</li>
+<li><strong>수상작 저작권을 통째로 가져가는 조건은 먼저 본다.</strong> 이번 달에 하나 그래서 패스했어요.</li>
+<li><strong>결과 나올 때까지 내리면 안 되는 것 목록을 따로 관리한다.</strong> 심사 중인 영상을 비공개로 바꾸면 안 되니까요. 지금 다섯 개가 그 목록에 있어요.</li>
+<li><strong>발표 방식을 미리 확인한다.</strong> 메일인지, 홈페이지 공지인지, 선정자한테만 연락인지. 구세군 건으로 배웠어요.</li>
+</ul>
+<h2>아직 안 끝났어요</h2>
+<p>결과 기다리는 게 여덟 개 있어요. 이달에 셋, 12월에 넷, 내년 2월에 하나. 그리고 이번 주에 해커톤 하나를 제출했어요. 그건 결과 나오면 따로 쓸게요. 떨어져도요.</p>
+<p>열다섯 번 내고 0번. 이 숫자가 1이 되는 날 또 쓸게요. 안 되면 그것도 쓸게요. 어차피 제일 많이 읽히는 건 그쪽이더라고요.</p>
+<hr />
+<p><em>AI 숏폼 공모전에 처음 나갔다가 떨어진 이야기는 <a href="/posts/2026-09-25-AI로-30초-영상-만들어-공모전-나갔다가-떨어진-제작-가계부.html">5편</a>에 돈과 시간표까지 적어뒀어요.</em></p>
+<p><em>이런 삽질을 모아놓은 전자책 『AI로 토스 미니앱 11개 만든 비개발자의 역습』은 <a href="https://kmong.com/self-marketing/803533">크몽</a>에 있어요.</em></p>
+            </div>
+            
+    <div class="adsense-slot">
+        <!-- 본문 내 광고 영역 -->
+        <ins class="adsbygoogle"
+             style="display:block; text-align:center;"
+             data-ad-layout="in-article"
+             data-ad-format="fluid"
+             data-ad-client="ca-pub-3073744952767165"
+             data-ad-slot="body"></ins>
+        <script>
+             (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+    </div>
+    
+        </article>
+        
+        </main>
+        
+        <!-- Right Sidebar -->
+        <aside class="sidebar">
+            
+            <!-- Bio Widget -->
+            <div class="widget">
+                <h3 class="widget-title"><i class="fa-solid fa-user"></i> 프로필</h3>
+                <p style="font-size: 0.95rem; color: var(--text-muted);">
+                    코딩은 못 하지만 궁금한 건 못 참는 비개발자 Luka의 삽질 기록이에요. 직접 파보고, 막힌 데까지 그대로 적습니다.
+                </p>
+            </div>
+            
+            <!-- AdSense Sidebar Slot -->
+            
+    <div class="widget">
+        <h3 class="widget-title"><i class="fa-solid fa-rectangle-ad"></i> 광고</h3>
+        <div class="adsense-slot">
+            <!-- 사이드바 광고 영역 -->
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-3073744952767165"
+                 data-ad-slot="sidebar"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <script>
+                 (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+        </div>
+    </div>
+    
+            
+            <!-- Recent Posts Widget -->
+            <div class="widget">
+    <h3 class="widget-title"><i class="fa-solid fa-list"></i> 최근 포스팅</h3>
+    <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px;">
+        <li><a href="/posts/2026-11-20-공모전-네-번-연속-떨어진-11월.html" style="font-size: 0.95rem; line-height: 1.4; display: block;">공모전에 네 번 연속 떨어진 11월 — 열다섯 번 내고 아직 한 번도 못 붙은 사람의 중간 정산</a></li>
+        <li><a href="/posts/2026-10-30-쓸모는-없는데-웃긴-걸-만들었어요.html" style="font-size: 0.95rem; line-height: 1.4; display: block;">쓸모는 없는데 웃긴 걸 만들었어요 — 웹페이지를 기어다니는 무당벌레</a></li>
+        <li><a href="/posts/2026-10-27-토스는-하루-구글-플레이는-14일.html" style="font-size: 0.95rem; line-height: 1.4; display: block;">토스는 하루, 구글 플레이는 14일 — 첫 앱을 올리려면 테스터 12명이 필요했어요</a></li>
+        <li><a href="/posts/2026-10-23-합치면-진화하는-게임을-만들고-랭킹-100위까지-준비했어요.html" style="font-size: 0.95rem; line-height: 1.4; display: block;">합치면 진화하는 게임을 만들고 랭킹 100위까지 준비했어요 — 지금 랭킹에 있는 이름은 하나예요</a></li>
+        <li><a href="/posts/2026-10-20-안-읽은-메일-6340통을-AI랑-같이-치운-이야기.html" style="font-size: 0.95rem; line-height: 1.4; display: block;">안 읽은 메일 6,340통을 AI랑 같이 치운 이야기 — AI는 읽기만 하고, 지우는 건 제가 했어요</a></li>
+    </ul>
+</div>
+
+            
+        </aside>
+        
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <ul class="footer-links">
+                <li><a href="/">홈</a></li>
+                <li><a href="/about.html">소개</a></li>
+                <li><a href="/contact.html">연락처</a></li>
+                <li><a href="/privacy-policy.html">개인정보처리방침</a></li>
+                <li><a href="https://github.com/metaluca27" target="_blank">GitHub</a></li>
+            </ul>
+            <p>&copy; 2026 InfoLoomia. Powered by NABE (Nova Autonomous Blog Engine).</p>
+        </div>
+    </footer>
+
+</body>
+</html>
