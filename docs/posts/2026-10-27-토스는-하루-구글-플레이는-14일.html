@@ -488,6 +488,17 @@
         .footer-links a:hover {
             color: var(--text-main);
         }
+        /* 본문 사진: 글 폭에 맞추고, 세로로 긴 폰 캡처는 너무 커지지 않게 */
+        .post-content img {
+            display: block;
+            max-width: 100%;
+            max-height: 640px;
+            width: auto;
+            height: auto;
+            margin: 1.5rem auto;
+            border-radius: 10px;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+        }
     </style>
 </head>
 <body>

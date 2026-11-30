@@ -12,7 +12,8 @@
     <meta property="og:title" content="앱을 내고 45분 뒤에 시장조사를 했어요 — 하루 만에 만든 앱, 두 달째 안 보낸 메일">
     <meta property="og:description" content="청각장애인 대화 도우미 앱을 하루 만에 만들어 토스에 냈어요. 비슷한 앱이 있는지는 출시하고 45분 뒤에야 찾아봤고요. 조사해서 알게 된 것, 그리고 두 달이 지나도록 소개 메일을 안 보낸 이유에 대한 기록.">
     <meta property="og:url" content="https://infoloomia.com/posts/2026-10-16-%EC%95%B1%EC%9D%84-%EB%82%B4%EA%B3%A0-45%EB%B6%84-%EB%92%A4%EC%97%90-%EC%8B%9C%EC%9E%A5%EC%A1%B0%EC%82%AC%EB%A5%BC-%ED%96%88%EC%96%B4%EC%9A%94.html">
-    <meta name="twitter:card" content="summary">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:image" content="https://infoloomia.com/images/posts/najombwa-voice-1130.webp">
     <meta property="article:published_time" content="2026-10-16T00:00:00+09:00">
     <meta property="article:author" content="https://infoloomia.com/about.html">
     <script type="application/ld+json">
@@ -38,7 +39,8 @@
       },
       "isPartOf": {
         "@id": "https://infoloomia.com/#website"
-      }
+      },
+      "image": "https://infoloomia.com/images/posts/najombwa-voice-1130.webp"
     },
     {
       "@type": "BreadcrumbList",
@@ -486,6 +488,17 @@
         .footer-links a:hover {
             color: var(--text-main);
         }
+        /* 본문 사진: 글 폭에 맞추고, 세로로 긴 폰 캡처는 너무 커지지 않게 */
+        .post-content img {
+            display: block;
+            max-width: 100%;
+            max-height: 640px;
+            width: auto;
+            height: auto;
+            margin: 1.5rem auto;
+            border-radius: 10px;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+        }
     </style>
 </head>
 <body>
@@ -630,6 +643,7 @@
 <p>자막 앱은 듣기만 해요. 말하기 앱은 말하기만 해요. <strong>둘을 한 화면에 합친 건 제가 찾아본 범위에선 없었어요.</strong></p>
 <p>근데 대화는 듣기랑 말하기가 같이 일어나잖아요. 거기가 나좀봐의 자리였어요.</p>
 <p>하나 더 있었어요. 다른 말하기 앱들은 목소리가 기계음 하나예요. 나좀봐는 여덟 가지 중에 고를 수 있어요. 젊은 여자, 중년 남자, 할머니. 스무 살 여성이 중년 남성 기계음으로 말하지 않아도 돼요. 이건 재미로 만든 전 앱에서 그대로 가져온 기능인데, 여기 와서 의미가 달라졌어요.</p>
+<p><img alt="나좀봐 첫 화면 — 개구쟁이 소년부터 구수한 할머니까지 여덟 가지 목소리 중에 내 목소리를 골라요" src="/images/posts/najombwa-voice-1130.webp" /></p>
 <h2>조사해서 알게 된 약점</h2>
 <p>좋은 것만 나온 건 아니에요.</p>
 <p>국내 1위 자막 앱은 정확도가 97%라고 밝히고 있어요. 구글 자막 기능은 무료고 안드로이드 폰에 기본으로 들어 있어요. 인터넷이 없어도 돼요.</p>

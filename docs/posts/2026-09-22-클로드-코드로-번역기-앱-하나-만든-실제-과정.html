@@ -12,7 +12,8 @@
     <meta property="og:title" content="클로드 코드로 번역기 앱 하나 만든 실제 과정 — 코딩 못 하는 사람은 그날 뭘 했나">
     <meta property="og:description" content="일본 출장 전날, 코딩 못 하는 비개발자가 AI한테 시켜서 마주보고 쓰는 음성 번역기 &#x27;마주톡&#x27;을 하루 만에 만들었어요. 결과 말고 과정을 처음부터 끝까지. 제가 한 일과 AI가 한 일을 나눠서 적었어요.">
     <meta property="og:url" content="https://infoloomia.com/posts/2026-09-22-%ED%81%B4%EB%A1%9C%EB%93%9C-%EC%BD%94%EB%93%9C%EB%A1%9C-%EB%B2%88%EC%97%AD%EA%B8%B0-%EC%95%B1-%ED%95%98%EB%82%98-%EB%A7%8C%EB%93%A0-%EC%8B%A4%EC%A0%9C-%EA%B3%BC%EC%A0%95.html">
-    <meta name="twitter:card" content="summary">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:image" content="https://infoloomia.com/images/posts/majutalk-screen-1130.webp">
     <meta property="article:published_time" content="2026-09-22T00:00:00+09:00">
     <meta property="article:author" content="https://infoloomia.com/about.html">
     <script type="application/ld+json">
@@ -38,7 +39,8 @@
       },
       "isPartOf": {
         "@id": "https://infoloomia.com/#website"
-      }
+      },
+      "image": "https://infoloomia.com/images/posts/majutalk-screen-1130.webp"
     },
     {
       "@type": "BreadcrumbList",
@@ -486,6 +488,17 @@
         .footer-links a:hover {
             color: var(--text-main);
         }
+        /* 본문 사진: 글 폭에 맞추고, 세로로 긴 폰 캡처는 너무 커지지 않게 */
+        .post-content img {
+            display: block;
+            max-width: 100%;
+            max-height: 640px;
+            width: auto;
+            height: auto;
+            margin: 1.5rem auto;
+            border-radius: 10px;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+        }
     </style>
 </head>
 <body>
@@ -540,8 +553,7 @@
                 <p>안녕하세요, 코딩은 못 하지만 IT가 너무 궁금한 비개발자 루카(Luka)입니다.</p>
 <p>지난 글들은 전부 "만들고 나서 생긴 일"이었어요. 그래서 이번엔 "만드는 동안 생긴 일"을 써보려고요. 코딩 못 하는 사람이 AI한테 앱을 시키면, 그 사람은 그날 실제로 뭘 하고 있는 걸까요? 저도 궁금해서 그날 기록을 다시 뒤져봤어요.</p>
 <p>주인공은 <strong>마주톡</strong>이에요. 여행 가서 현지인이랑 폰 하나를 사이에 두고 대화하는 음성 번역기예요. 7월 10일 하루에 만들었어요. <a href="https://vaulted-bus-346411.web.app/talk">여기</a>서 지금도 열려요. 크롬에서 여시면 돼요.</p>
-<!-- 📷 캡처 1: 마주톡 실제 화면 (위아래 분할, 위쪽 뒤집힌 거 보이게) -->
-
+<p><img alt="마주톡 실제 화면 — 위쪽은 맞은편 사람이 읽도록 거꾸로 뒤집혀 있고, 아래쪽은 제 쪽이에요" src="/images/posts/majutalk-screen-1130.webp" /></p>
 <h2>왜 만들었냐면요</h2>
 <p>일본 출장이 잡혀 있었어요. 7일짜리. 번역 앱이야 세상에 많죠. 근데 제가 원한 건 딱 하나였어요. <strong>폰을 테이블에 놓고, 저랑 상대방이 양쪽에서 같이 보는 것.</strong> 번역된 글자를 보여주려고 폰을 돌려서 내미는 그 동작이 싫었거든요.</p>
 <p>그리고 하나 더. 이집트 아랍어가 필요했어요. 보통 번역기의 아랍어는 뉴스에 나오는 표준 아랍어인데, 이집트 사람들이 길에서 쓰는 말은 달라요. 이건 뒤에 또 나와요.</p>
