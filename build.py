@@ -104,6 +104,121 @@ def get_adsense_codes():
         "body": body_code
     }
 
+
+# ---------- 구조화 데이터(JSON-LD) + 공유 미리보기(OG) 태그 ----------
+import json
+import html as _html
+
+SITE_URL = f"https://{CONFIG['domain']}"
+PERSON_ID = f"{SITE_URL}/about.html#luka"
+WEBSITE_ID = f"{SITE_URL}/#website"
+PERSON_SAME_AS = [
+    "https://luca-darakbang.netlify.app/",
+    "https://www.youtube.com/@metaluca8563",
+    "https://brunch.co.kr/@metaluca8560",
+    "https://www.threads.com/@metaluca2750",
+    "https://github.com/metaluca27",
+]
+
+def _person():
+    return {
+        "@type": "Person",
+        "@id": PERSON_ID,
+        "name": "루카 (Luka)",
+        "alternateName": "Luka",
+        "url": f"{SITE_URL}/about.html",
+        "jobTitle": "앱개발자 · 작가 · 다락방대표",
+        "sameAs": PERSON_SAME_AS,
+    }
+
+def _jsonld(data):
+    text = json.dumps(data, ensure_ascii=False, indent=2).replace("</", "<\\/")
+    return '<script type="application/ld+json">\n' + text + '\n</script>'
+
+def _og(title, description, url, og_type, image=None, published=None):
+    esc = lambda v: _html.escape(v, quote=True)
+    tags = [
+        f'<meta property="og:site_name" content="{esc(CONFIG["blog_title"])}">',
+        '<meta property="og:locale" content="ko_KR">',
+        f'<meta property="og:type" content="{og_type}">',
+        f'<meta property="og:title" content="{esc(title)}">',
+        f'<meta property="og:description" content="{esc(description)}">',
+        f'<meta property="og:url" content="{esc(url)}">',
+        f'<meta name="twitter:card" content="{"summary_large_image" if image else "summary"}">',
+    ]
+    if image:
+        tags.append(f'<meta property="og:image" content="{esc(image)}">')
+    if published:
+        tags.append(f'<meta property="article:published_time" content="{published}">')
+        tags.append(f'<meta property="article:author" content="{SITE_URL}/about.html">')
+    return "\n    ".join(tags)
+
+def _first_image(body_markdown):
+    m = re.search(r"!\[[^\]]*\]\((/images/[^)\s]+)", body_markdown)
+    return f"{SITE_URL}{urllib.parse.quote(m.group(1))}" if m else None
+
+def _iso(date_str):
+    return f"{date_str[:10]}T00:00:00+09:00"
+
+def post_seo_head(post, url):
+    image = _first_image(post["body_markdown"])
+    desc = post["description"] or CONFIG["blog_subtitle"]
+    headline = post["title"] if len(post["title"]) <= 110 else post["title"][:109] + "…"
+    article = {
+        "@type": "BlogPosting",
+        "@id": f"{url}#article",
+        "headline": headline,
+        "description": desc,
+        "datePublished": _iso(post["date"]),
+        "dateModified": _iso(post.get("modified") or post["date"]),
+        "inLanguage": "ko-KR",
+        "articleSection": post["category"],
+        "mainEntityOfPage": url,
+        "url": url,
+        "author": {"@id": PERSON_ID},
+        "publisher": {"@id": PERSON_ID},
+        "isPartOf": {"@id": WEBSITE_ID},
+    }
+    if image:
+        article["image"] = image
+    crumbs = {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "홈", "item": f"{SITE_URL}/"},
+            {"@type": "ListItem", "position": 2, "name": post["title"], "item": url},
+        ],
+    }
+    graph = {"@context": "https://schema.org", "@graph": [article, crumbs, _person()]}
+    return _og(post["title"], desc, url, "article", image, _iso(post["date"])) + "\n    " + _jsonld(graph)
+
+def home_seo_head():
+    url = f"{SITE_URL}/"
+    graph = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": WEBSITE_ID,
+                "url": url,
+                "name": CONFIG["blog_title"],
+                "description": CONFIG["blog_subtitle"],
+                "inLanguage": "ko-KR",
+                "publisher": {"@id": PERSON_ID},
+            },
+            {
+                "@type": "Blog",
+                "@id": f"{url}#blog",
+                "url": url,
+                "name": CONFIG["blog_title"],
+                "description": CONFIG["blog_subtitle"],
+                "inLanguage": "ko-KR",
+                "author": {"@id": PERSON_ID},
+            },
+            _person(),
+        ],
+    }
+    return _og(CONFIG["blog_title"], CONFIG["blog_subtitle"], url, "website") + "\n    " + _jsonld(graph)
+
 def build_recent_posts_widget(posts_metadata):
     """사이드바 최근 글 위젯 빌드"""
     widget_html = '<div class="widget">\n'
@@ -148,7 +263,9 @@ def main():
                 print(f"[SKIP] 예약 발행 대기 ({date_str}): {title}")
                 continue
 
+            mod_match = re.search(r"^modified:\s*[\"']?([0-9-]{10})", raw_content, re.MULTILINE)
             posts_metadata.append({
+                "modified": mod_match.group(1) if mod_match else None,
                 "filename": filename,
                 "title": title,
                 "date": date_str,
@@ -206,10 +323,9 @@ def main():
         rendered = rendered.replace("{{ adsense_head_code }}", ads_codes["head"])
         rendered = rendered.replace("{{ adsense_sidebar_code }}", ads_codes["sidebar"])
         # 대표 주소: 사이트맵과 같은 방식(한글을 퍼센트 인코딩)으로 적는다
-        rendered = rendered.replace(
-            "{{ canonical_url }}",
-            f"https://{CONFIG['domain']}/posts/{urllib.parse.quote(post['filename'])}.html",
-        )
+        post_url = f"https://{CONFIG['domain']}/posts/{urllib.parse.quote(post['filename'])}.html"
+        rendered = rendered.replace("{{ canonical_url }}", post_url)
+        rendered = rendered.replace("{{ seo_head }}", post_seo_head(post, post_url))
 
         output_file_path = os.path.join(PUBLIC_POSTS_DIR, f"{post['filename']}.html")
         with open(output_file_path, "w", encoding="utf-8") as f:
@@ -258,6 +374,7 @@ def main():
     rendered_index = rendered_index.replace("{{ adsense_head_code }}", ads_codes["head"])
     rendered_index = rendered_index.replace("{{ adsense_sidebar_code }}", ads_codes["sidebar"])
     rendered_index = rendered_index.replace("{{ canonical_url }}", f"https://{CONFIG['domain']}/")
+    rendered_index = rendered_index.replace("{{ seo_head }}", home_seo_head())
 
     index_output_path = os.path.join(PUBLIC_DIR, "index.html")
     with open(index_output_path, "w", encoding="utf-8") as f:
